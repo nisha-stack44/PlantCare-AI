@@ -5,7 +5,7 @@ Upload a plant leaf image and get the predicted plant, disease name, confidence 
 ## Training Notebook (code and results)
 https://www.kaggle.com/code/trishadasgupta2026/notebook44
 ## Trained Model (best_model.keras)
-[https://www.kaggle.com/code/trishadasgupta2026/notebook44]
+[https://drive.google.com/file/d/1utNvfV-1nwMQKJ8LIb5JjfrZFRqU5rd5/view?usp=sharing]
 ## Run the app
 pip install -r requirements.txt
 streamlit run app.py
