@@ -32,7 +32,7 @@ The app is built with Streamlit. It supports English and Bangla (বাংলা
 The model was trained on PlantVillage images (single leaf, plain background), so accuracy may be lower on real-field photos with complex backgrounds. For best results, use one leaf per photo, good natural light and a close, focused shot. The predictions are general guidance only. For serious cases, please consult a local agriculture expert.
 ## Training Notebook (code and results)
 https://www.kaggle.com/code/trishadasgupta2026/notebook44
-## Trained Model (best_model.keras)_(ResNet50)[https://drive.google.com/file/d/1utNvfV-1nwMQKJ8LIb5JjfrZFRqU5rd5/view?usp=sharing
+## Trained Model (best_model.keras,ResNet50) https://drive.google.com/file/d/1utNvfV-1nwMQKJ8LIb5JjfrZFRqU5rd5/view?usp=sharing
 ## Run the app
 
 ### Requirements
